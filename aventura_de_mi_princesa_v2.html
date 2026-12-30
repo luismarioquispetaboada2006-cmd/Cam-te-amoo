@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d2b"><title>Para mi Camí nenis 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#50346f,#211432 58%,#10091c);color:#fff3fb;font-family:system-ui,sans-serif;text-align:center;min-height:100vh}main{max-width:720px;margin:auto;padding:20px 15px 35px}.panel{background:#ffffff12;border:1px solid #ffb9df88;border-radius:25px;padding:22px;box-shadow:0 14px 40px #0005}h1{font-size:clamp(2rem,8vw,3.4rem);color:#ffd0eb;text-shadow:0 0 20px #ff55b4;line-height:1.1}h2{color:#ffd2ec}p{line-height:1.6}.hidden{display:none!important}button{border:0;border-radius:99px;padding:13px 20px;margin:7px;background:linear-gradient(135deg,#ff9bd1,#ff4eaa);color:#35152e;font-size:1rem;font-weight:800;cursor:pointer}.soft{background:#ffffff18;color:white;border:1px solid #ffffff55}.tag{display:inline-block;border:1px solid #ffb5df99;border-radius:99px;padding:6px 12px;color:#ffd6ed;font-size:.85rem}.big{font-size:4rem}.small{font-size:.9rem;color:#ddcce9}.scene{height:360px;position:relative;overflow:hidden;border:2px solid #ff9bd7;border-radius:22px;margin:15px 0;background:linear-gradient(#21153f,#574076 70%,#21152e);touch-action:manipulation}.moon{position:absolute;right:9%;top:7%;font-size:3.6rem;filter:drop-shadow(0 0 18px #fff1a8)}.castle{position:absolute;bottom:45px;left:50%;transform:translateX(-50%);font-size:5rem;filter:drop-shadow(0 0 14px #ffb2e0)}.floor{position:absolute;bottom:0;height:48px;background:#24152f;width:100%;border-top:2px solid #b78bdb}.hero{position:absolute;bottom:36px;left:8%;font-size:3rem}.collect{position:absolute;font-size:2.2rem;padding:0;margin:0;background:none;box-shadow:none;animation:bob 1.7s infinite ease-in-out;filter:drop-shadow(0 0 10px #ff75c2)}@keyframes bob{50%{transform:translateY(-10px)}}.meter{height:9px;border-radius:20px;background:#ffffff25;overflow:hidden;margin:10px 0}.meter span{display:block;height:100%;background:linear-gradient(90deg,#ff77c2,#ffe1f2);width:0;transition:.3s}.note{min-height:62px;font-size:1.05rem;color:#ffe2f2}.choices button{display:block;width:100%;max-width:360px;margin:10px auto}.glow{color:#ffd2eb;text-shadow:0 0 14px #ff55b4}.stars{font-size:1.5rem;letter-spacing:8px;color:#ffe7a6}
+</style></head>
+<body><main>
+<section id="welcome" class="panel">
+<div class="big">🌙🎀✨</div><span class="tag">UNA AVENTURA HECHA PARA TI</span>
+<h1>La aventura de mi princesa</h1>
+<p>Hola, mi <b>Camí nenis</b> 💗<br>Hoy eres la protagonista. Hay tres pequeñas misiones esperándote y una sorpresa al final.</p>
+<p class="small">Para mi ratoncita y mi princesa, con mucho cariño.</p>
+<button onclick="show('level1')">Empezar mi aventura 💞</button>
+</section>
+
+<section id="level1" class="hidden">
+<span class="tag">NIVEL 1 · EL CIELO DE CORAZONES</span><h2>Junta 5 corazones, mi ratoncita 💗</h2>
+<div class="meter"><span id="bar1"></span></div><p id="count1" class="small">0 de 5 corazones</p>
+<div class="scene" id="scene1"><div class="moon">🌙</div><div class="hero">🐱🎀</div><div class="floor"></div></div>
+<p id="note1" class="note">Toca los corazones que brillan en el cielo.</p>
+</section>
+
+<section id="level2" class="panel hidden">
+<div class="big">🌷💌</div><span class="tag">NIVEL 2 · UNAS PALABRAS PARA TI</span>
+<h2>Unas cositas que quiero que sepas</h2>
+<p>Elige una estrellita para descubrir un mensaje.</p>
+<div class="choices">
+<button onclick="reveal(this,'Tu sonrisa tiene esa magia bonita de alegrar hasta un día común. 💗')">⭐ Estrellita 1</button>
+<button onclick="reveal(this,'Me encanta que seas tú: con tus ocurrencias, tus ideas y tu manera tan especial de ver el mundo. 🎀')">⭐ Estrellita 2</button>
+<button onclick="reveal(this,'Deseo que nunca te falten motivos para sentirte orgullosa de ti y feliz por todo lo que vas logrando. 🌷')">⭐ Estrellita 3</button>
+</div><p id="starNote" class="note"></p><button id="to3" class="hidden" onclick="show('level3')">Seguir la aventura 🌙</button>
+</section>
+
+<section id="level3" class="hidden">
+<span class="tag">NIVEL 3 · EL CAMINO A LA LUNA</span><h2>Encuentra la luna especial 🌙</h2>
+<p class="small">Toca la luna para llegar a la última sorpresa.</p>
+<div class="scene" style="background:linear-gradient(#17102f,#4b3975 72%,#21152e)">
+<div class="stars" style="position:absolute;top:12%;left:8%">✦ · ✧ · ✦</div>
+<div class="castle">🏰</div><button style="position:absolute;right:12%;top:18%;font-size:3rem;background:none;padding:0;filter:drop-shadow(0 0 16px #fff1a8)" onclick="show('final')">🌙</button>
+<div class="floor"></div><div class="hero">🐱🎀</div></div>
+</section>
+
+<section id="final" class="panel hidden">
+<div class="big">👑💗🌙</div><span class="tag">TU SORPRESA FINAL</span>
+<h1 class="glow">Para mi Camí nenis</h1>
+<p>Mi ratoncita hermosa, espero que esta pequeña aventura te haya sacado una sonrisa. Quería hacerte algo diferente y recordarte que eres una persona muy especial. Me encanta tu sonrisa, tu forma de ser y esos detallitos que te hacen única. Deseo que siempre tengas confianza en ti, que persigas tus sueños y que nunca te falten cariño, respeto ni razones para sonreír. Gracias por ser tú, mi princesa. 💗</p>
+<div class="stars">✦ ✧ 🌷 ✧ ✦</div><h2>Con cariño, para ti. 🎀</h2>
+<button onclick="show('welcome')">Volver a vivir la aventura 💞</button>
+</section>
+</main>
+<script>
+const ids=['welcome','level1','level2','level3','final'];function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));if(id==='level1')begin();}
+let got=0;function begin(){got=0;document.getElementById('note1').textContent='Toca los corazones que brillan en el cielo.';document.getElementById('scene1').querySelectorAll('.collect').forEach(x=>x.remove());spawn();}
+function spawn(){let s=document.getElementById('scene1');s.querySelectorAll('.collect').forEach(x=>x.remove());if(got===5){setTimeout(()=>show('level2'),700);return;}let b=document.createElement('button');b.className='collect';b.textContent='💗';b.style.left=(8+Math.random()*78)+'%';b.style.top=(17+Math.random()*58)+'%';b.onclick=()=>{got++;document.getElementById('bar1').style.width=(got*20)+'%';document.getElementById('count1').textContent=got+' de 5 corazones';document.getElementById('note1').textContent=['¡Un corazoncito para ti!','Cada uno lleva un poquito de cariño.','Vas muy bien, princesa.','Ya casi llegas a la sorpresa.','¡Misión completada, mi Camí! 💗'][got-1];b.remove();setTimeout(spawn,350)};s.appendChild(b);}
+let revealed=0;function reveal(btn,msg){if(btn.dataset.done)return;btn.dataset.done='1';btn.textContent='💖 Descubierto';document.getElementById('starNote').textContent=msg;revealed++;if(revealed===3)document.getElementById('to3').classList.remove('hidden');}
+</script></body></html>
